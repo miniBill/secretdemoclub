@@ -1022,7 +1022,7 @@ getTier post =
             Ok [ Bronze, Gold, Silver ]
 
         Ok [ Free ] ->
-            Ok [ Bronze, Gold, Silver ]
+            Ok []
 
         Ok tiers ->
             Err ("Unexpected tiers: " ++ String.join ", " (List.map tierToString tiers))
